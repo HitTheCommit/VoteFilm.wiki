@@ -1,4 +1,4 @@
-# Bienvenido a la wiki de VoteFilm !
+## Bienvenido a la wiki de VoteFilm !
 
 ### Que es VoteFilm?
 
